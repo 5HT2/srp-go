@@ -8,12 +8,11 @@ WORKDIR /srp-go
 RUN export DEBIAN_FRONTEND=noninteractive && \
   >/dev/null apt-get update && \
   >/dev/null apt-get install --no-install-recommends -y \
-    ca-certificates \
-    meson build-essential curl \
-    libglib2.0-dev libjpeg62-turbo-dev libpng-dev \
+    ca-certificates meson build-essential curl \
+    libglib2.0-dev-bin libjpeg62-turbo-dev libpng-dev \
     libwebp-dev libtiff5-dev libgif-dev libexif-dev libxml2-dev libpoppler-glib-dev \
     swig libmagickwand-dev libpango1.0-dev libmatio-dev libopenslide-dev libcfitsio-dev \
-    libgsf-1-dev libfftw3-dev liborc-0.4-dev librsvg2-dev libimagequant-dev libheif-dev && \
+    libgsf-1-dev libfftw3-dev liborc-0.4-dev-bin librsvg2-dev libimagequant-dev libheif-dev && \
   rm -rfv /var/lib/apt/lists/*
 
 ARG LIBVIPS_VERSION=8.19.0
