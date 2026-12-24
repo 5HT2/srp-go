@@ -1,4 +1,4 @@
-FROM golang:1.20
+FROM golang:1.26
 
 ARG LIBVIPS_VERSION=8.11.2
 
